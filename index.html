@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <h2>BMI Calculator</h2>
+  <input type="number" id="weight" placeholder="Weight (kg)">
+  <input type="number" id="height" placeholder="Height (m)">
+  <button onclick="calculateBMI()">Calculate</button>
+  <p id="result"></p>
+
+  <script>
+    function calculateBMI() {
+      let weight = parseFloat(document.getElementById("weight").value);
+      let height = parseFloat(document.getElementById("height").value);
+      let bmi = weight / (height * height);
+      document.getElementById("result").innerText = "Your BMI is " + bmi.toFixed(2);
+    }
+  </script>
+  
+</body>
+</html>
